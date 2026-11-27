@@ -314,15 +314,20 @@ section {
 }
 
 .project-knowledge {
-    display: -webkit-box;
+    display: flex;
     margin-top: 8px;
-    min-height: 1.4em;
-    overflow: hidden;
-    font-size: 14px;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.project-knowledge-item {
+    padding: 4px 8px;
+    border-radius: 4px;
+    background-color: var(--pale-blue);
+    font-size: 12px;
+    font-weight: bolder;
     line-height: 1.4;
-    line-clamp: 1;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 1;
+    color: white;
 }
 
 .project-title,
